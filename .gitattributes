@@ -1,0 +1,10 @@
+* text=auto
+*.cs text diff=csharp
+*.unity -text
+*.prefab -text
+*.asset -text
+*.png binary
+*.jpg binary
+*.exr binary
+*.fbx binary
+*.wav binary
