@@ -1,0 +1,9 @@
+Quaternius - Ultimate Spaceships (May 2021), CC0 1.0 (domínio público, uso comercial liberado).
+https://opengameart.org/content/lowpoly-spaceships-pack
+
+Usados em Assets/Resources/Enemies:
+  Drone      = Spitfire (vermelha)        - interceptador
+  Fighter    = Insurgent (roxa)           - caça
+  Bomber     = Challenger (verde)         - bombardeiro
+  Boss       = Executioner (repintada)    - mini-chefe SENTINELA e chefão DREADNOUGHT
+  Mothership = Imperial (vermelha)        - nave-mãe COLOSSO

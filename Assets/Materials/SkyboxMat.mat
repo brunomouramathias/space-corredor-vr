@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: SkyboxMat
+  m_Shader: {fileID: 4800000, guid: 53629f308d9f14849ba2d8e0790f781c, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 0
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap:
+    PreviewType: Skybox
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: a1b2c3d4e5f60718293a4b5c6d7e8f90, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Tex:
+        m_Texture: {fileID: 8900000, guid: 783e7a305afde4b959f43f742c286c95, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _DistortionIntensity: 0.06
+    - _DistortionScale: 2.5
+    - _DistortionSpeed: 0.35
+    - _DustBands: 0.75
+    - _Exposure: 1
+    - _GalaxyIntensity: 2
+    - _HorizonGlow: 0.45
+    - _NebulaScale: 2.5
+    - _OrientationSpeed: 1.2
+    - _PanoIntensity: 1.2
+    - _PanoRotation: 45
+    - _Rotation: 0
+    - _StarBrightness: 3.2
+    - _StarDensity: 280
+    - _StarTwinkle: 1.4
+    m_Colors:
+    - _GalaxyColor: {r: 0.4, g: 0.2, b: 0.06, a: 1}
+    - _NebulaColor1: {r: 0.04, g: 0, b: 0.28, a: 1}
+    - _NebulaColor2: {r: 0, g: 0.06, b: 0.35, a: 1}
+    - _NebulaColor3: {r: 0.25, g: 0, b: 0.08, a: 1}
+    - _OrientationAxis: {r: 0, g: 1, b: 0, a: 0}
+    - _SkyTint: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
