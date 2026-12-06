@@ -1,10 +1,32 @@
 * text=auto
-*.cs text diff=csharp
-*.unity -text
-*.prefab -text
-*.asset -text
+
+*.cs text
+*.md text
+*.json text
+*.asset text
+*.prefab text
+*.unity text
+*.meta text
+*.mat text
+*.anim text
+*.controller text
+*.shader text
+*.hlsl text
+*.asmdef text
+
 *.png binary
 *.jpg binary
+*.jpeg binary
+*.tga binary
 *.exr binary
+*.psd binary
 *.fbx binary
+*.obj binary
 *.wav binary
+*.mp3 binary
+*.ogg binary
+*.zip binary
+*.dll binary
+*.aar binary
+*.so binary
+*.apk binary

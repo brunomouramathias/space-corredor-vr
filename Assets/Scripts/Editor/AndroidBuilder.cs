@@ -26,8 +26,8 @@ public static class AndroidBuilder
         try
         {
             // 1. Configura caminhos do SDK, NDK e OpenJDK bundled no Unity Hub
-            string editorDir = @"C:\Program Files\Unity\Hub\Editor\6000.5.9f1\Editor";
-            string androidPlayerDir = Path.Combine(editorDir, "Data", "PlaybackEngines", "AndroidPlayer");
+            // Caminho da instalação do editor que está executando o build (funciona em qualquer máquina).
+            string androidPlayerDir = Path.Combine(EditorApplication.applicationContentsPath, "PlaybackEngines", "AndroidPlayer");
 
             string sdkPath = Path.Combine(androidPlayerDir, "SDK");
             string ndkPath = Path.Combine(androidPlayerDir, "NDK");

@@ -1,4 +1,4 @@
-# Unity (gerado)
+# Unity
 [Ll]ibrary/
 [Tt]emp/
 [Oo]bj/
@@ -6,27 +6,50 @@
 [Bb]uilds/
 [Ll]ogs/
 [Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
 .utmp/
-*.log
+.vsconfig
+sysinfo.txt
+*.stackdump
+crashlytics-build.properties
+
+# Pastas de recuperacao do editor
 Assets/_Recovery/
 Assets/_Recovery.meta
 
-# IDE
+# Projetos e arquivos gerados pela IDE
 .vs/
 .vscode/
+.idea/
 *.csproj
+*.unityproj
 *.sln
 *.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
 
-# Pacotes e segredos
+# Saida de build (o APK fica nas Releases do GitHub)
 *.apk
 *.aab
+*.unitypackage
 *.keystore
 *.jks
 
-# Locais
-_backup_claude/
-.DS_Store
-Thumbs.db
+# Logs e backups locais
+*.log
 *.bak
 *.bak.meta
+_backup_claude/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
